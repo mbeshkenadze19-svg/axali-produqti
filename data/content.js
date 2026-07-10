@@ -44,7 +44,7 @@ window.PAGE_DATA = {
         ctaLabel:      'შეკვეთის გაფორმება',
         ctaAnchor:     '#order-form',
       },
-      media:  { image: 'https://cdn.prod.website-files.com/600faaecb03ce57f6fa98050/64f76d2d2b2363aa83e8da4f_Growth_Alex.webp },
+      media:  { image: 'https://cdn.prod.website-files.com/600faaecb03ce57f6fa98050/64f76d2d2b2363aa83e8da4f_Growth_Alex.webp'},
       config: {},
     },
 
