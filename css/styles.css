@@ -252,7 +252,7 @@ h1, h2, h3, h4 {
   text-align: center;
   padding-top: var(--sp-10);
   padding-bottom: var(--sp-8);
-  background: linear-gradient(160deg, #8b0000 0%, #c0000f 45%, var(--color-primary) 100%);
+  background: linear-gradient(160deg, #002e8b 0%, #3000c0 45%, var(--color-primary) 100%);
   color: #fff;
   position: relative;
 }
